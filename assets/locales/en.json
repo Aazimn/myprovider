@@ -1,0 +1,12 @@
+{
+  "register": "Register",
+  "register_here": "Register Here",
+  "name": "Name",
+  "age": "Age",
+  "address": "Address",
+  "preferred_language": "Preferred Language",
+  "select_language": "Select Language",
+  "submit": "Submit",
+  "please_select_language": "Please select a language",
+  "registered_success": "Registered successfully!"
+}

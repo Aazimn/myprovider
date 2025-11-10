@@ -1,0 +1,12 @@
+{
+  "register": "രജിസ്റ്റർ",
+  "register_here": "ഇവിടെ രജിസ്റ്റർ ചെയ്യുക",
+  "name": "പേര്",
+  "age": "വയസ്കത",
+  "address": "വിലാസം",
+  "preferred_language": "പ്രിയപ്പെട്ട ഭാഷ",
+  "select_language": "ഭാഷ തിരഞ്ഞെടുക്കുക",
+  "submit": "സമർപ്പിക്കുക",
+  "please_select_language": "ദയവായി ഭാഷ തിരഞ്ഞെടുക്കുക",
+  "registered_success": "സഫലമായി രജിസ്റ്റർ ചെയ്തു!"
+}
